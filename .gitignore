@@ -11,3 +11,7 @@ __pycache__/
 
 # Аудиозаписи (убери эту строку, если хочешь их выложить)
 *.mp3
+# Local Quick, Draw! datasets
+/sprint1/data/quickdraw/
+/sprint1/data/quickdraw_bitmap/
+/sprint1/data/quickdraw_npy/
